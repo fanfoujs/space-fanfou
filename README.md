@@ -29,12 +29,11 @@
 
 ### 参阅
 
-| **→ [官方饭否](https://fanfou.com/spacefanfou)** | **→ [入门手册](https://spacekid.me/spacefanfou/)** |
-| :----------------------------------------------: | :------------------------------------------------: |
+- [fanfou-sdk](https://github.com/fanfoujs/fanfou-sdk-node) - 提供饭否 API 调用与 OAuth 授权支持
 
 ### 周边
 
-- [太空饭否 3D 打印冰箱贴](Artifacts/SpaceFanfouMagnet/README.md)：50 mm 蓝底白字模型、STL、3MF 和描摹 SVG。
+- [太空饭否 3D 打印冰箱贴](Artifacts/SpaceFanfouMagnet/README.md) - 50 mm 蓝底白字模型、STL、3MF 和描摹 SVG
 
 ### 协议
 
