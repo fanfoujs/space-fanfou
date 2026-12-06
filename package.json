@@ -52,7 +52,7 @@
 		"dom-chef": "^3.6.0",
 		"dom-element-is-natively-editable": "^1.0.4",
 		"domhandler": "^5.0.3",
-		"dompurify": "^3.3.0",
+		"dompurify": "^3.5.0",
 		"domutils": "^3.2.2",
 		"dot-prop": "^8.0.0",
 		"easings-css": "^1.0.0",
