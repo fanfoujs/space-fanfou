@@ -87,7 +87,7 @@
 		"react-tooltip-lite": "^1.9.1",
 		"safe-json-parse": "^4.0.0",
 		"select-dom": "^6.0.0",
-		"semver": "^7.1.1",
+		"semver": "^7.8.6",
 		"split-lines": "^2.0.0",
 		"string-width": "^4.1.0",
 		"tinydate": "^1.0.1",
@@ -105,7 +105,7 @@
 		"less": "^4.0.0",
 		"typescript": "^6.0.3",
 		"vite": "^7.3.0",
-		"web-ext": "^10.8.0",
+		"web-ext": "^10.10.0",
 		"wxt": "^0.21.5",
 		"xo": "^5.0.1"
 	}
